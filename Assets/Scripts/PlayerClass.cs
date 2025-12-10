@@ -52,6 +52,8 @@ public class PlayerClass : MonoBehaviour
         if (priorityNeeds.Count > 0)
         {
             // Sort by lowest currentValue first
+            //[Skill25] Sort a List of Key / Value pairs
+            //
             priorityNeeds.Sort((x, y) => x.currentValue.CompareTo(y.currentValue)); 
 
             AttributeEntryClass topNeed = priorityNeeds[0]; 

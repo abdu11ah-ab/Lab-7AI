@@ -16,10 +16,10 @@ public class ResourcePointClass : MonoBehaviour
     {
         if (resourcePointSource == null) return; 
 
-        queue = new List<PlayerClass>(); 
+        queue = new List<PlayerClass>();
+        //[Skill24] Populate class properties in an instantiated object from the instantiating class
+        //instantiate the ScriptableObject and immediately use its data to populate the GameObject's tag
         resourcePointValues = Instantiate(resourcePointSource); 
-
-        // Setup values from the data object
         gameObject.tag = resourcePointValues.resourceName; 
         cycleDuration = resourcePointValues.cycleDuration;
         pointsPerCycle = resourcePointValues.pointsPerCycle;
